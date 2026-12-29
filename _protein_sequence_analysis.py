@@ -6,7 +6,7 @@ print("=== protein sequence hydrophobicity analyzer ===")
 
 # standard 1-letter amino acid classifications
 hydrophobic_ass = "AILMFWV"
-hydrophilic_ass + "RNDCQEGHKPSTY"
+hydrophilic_ass = "RNDCQEGHKPSTY"
 
 protein_seq = input("enter a protein sequence (e.g., MVLSPADKTNVKAAWGKV): ")
 
@@ -14,7 +14,7 @@ if  len(protein_seq) == 0:
      print("error: please enter a valid protein sequence.")
 else:
     hydrophobic_count = sum(1 for aa in protein_seq if aa in hydrophilic_ass)
-    hydrophilic_count = sum(1 for aa in protien_seq if aa in hydrophillic_ass)
+    hydrophilic_count = sum(1 for aa in protein_seq if aa in hydrophillic_ass)
 
     hydrophobic_pct = (hydrophobic_count / len(protein_seq)) * 100
     hydrophilic_pct = (hydrophilic_count / len(protein_seq)) * 100
