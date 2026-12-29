@@ -30,7 +30,7 @@ axes[0].set_xticks(range(len(samples)),samples, rotation=45)
 axes[0].set_yticks(range(len(genes)),genes)
 
 axes[0].set_title("gene expreesion heatmap")
-axas[0].set_xlabel("samples")
+axes[0].set_xlabel("samples")
 axes[0].set_ylabel("genes")
 
 # (B) volcano plot (synthetic log2 fold change & -log10 p-value)
