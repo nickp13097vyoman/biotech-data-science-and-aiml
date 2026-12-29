@@ -8,7 +8,7 @@ print("=== protein sequence hydrophobicity analyzer ===")
 hydrophobic_ass = "AILMFWV"
 hydrophilic_ass + "RNDCQEGHKPSTY"
 
-protein_seq = input("enter a protein sequence (e.g., MVLSPADKTNVKAAWGKV)
+protein_seq = input("enter a protein sequence (e.g., MVLSPADKTNVKAAWGKV): ")
 
 if  len(protein_seq) == 0:
      print("error: please enter a valid protein sequence.")
