@@ -8,10 +8,10 @@ np.random.seed(42)
 # sample gene expression matrix (genes X samples)
 genes = [f"gene_{i}" for i in range(1, 21)]
 samples = ["ctrl_l", "ctrl_2", "ctrl_3", "treat_1", "treat_2", "treat_3",]
-expr = pd.dataframe(
-    np.random.normal(loc=5.0, scale=1.2, size+(20, 6)),
+expr = pd.dataFrame(
+    np.random.normal(loc=6.0, scale=1.2, size=(20, 6)),
     index=genes,
-    columns=sample,
+    columns=samples,
 )
 
 # shift specific genes to simulate up- and down-regulation
