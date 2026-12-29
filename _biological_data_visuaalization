@@ -1,7 +1,6 @@
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import seaborn as sns
 
 np.random.seed(42)
 
@@ -21,7 +20,15 @@ expr.loc[["gene_5", "gene_11"], ["treat_1", "treat_2", "treat_3"]] -= 2.8
 fig, axes = plt.subplots(1, 2, figssize=(13, 5))
 
 # (A) gene expression heatmap
-sns.heatmap(expr, cmap="vlag", center=5.0, ax=axes[0], cbar_kws={"label": "log2 expression"})
+)
+im = axes[0].imshow(expr.values,
+cmap="rdbu_r", aspect="auto")
+
+fig.colorbar(im, ax=axes[0], label="log2_expression")
+axes[0].set_xticks(range(len(samples)),samples, rotation=45)
+
+axes[0].set_yticks(range(len(genes)),genes)
+
 axes[0].set_title("gene expreesion heatmap")
 axas[0].set_xlabel("samples")
 axes[0].set_ylabel("genes")
