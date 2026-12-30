@@ -19,7 +19,7 @@ X_train = np.array([
 
 # labels: 0 = healthy, 1 = diseased
 y_train = np.array([0, 0, 0, 1, 1, 1, 1])
-labels_name = {0: "healthy", 1: "diseased"}
+label_names = {0: "healthy", 1: "diseased"}
 
 def predict_knn(x_new, x_train, y_train, k=3):
    # euclidean distance from the new sample tp every training sample
