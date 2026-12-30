@@ -32,7 +32,8 @@ def predict_knn(x_new, x_train, y_train, k=3):
    votes = y_train[nearest]
    predicition = 1 if np.sum(votes) > k / 2 else 0
 
-  return prediction, nearest, distances
+  return prediction, nearest,
+  distances
 
 # new project sample to classify
 new_sample = np.array([7.8, 8.0, 7.0])
