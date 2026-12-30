@@ -31,8 +31,8 @@ def predict_knn(x_new, x_train, y_train, k=3):
    # majoority vote among the  nighboues
    votes = y_train[nearest]
    predicition = 1 if np.sum(votes) > k / 2 else 0
-    return prediction, nearest, distance.
-  
+   return prediction, nearest, distance
+   
 # new project sample to classify
 new_sample = np.array([7.8, 8.0, 7.0])
 
