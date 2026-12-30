@@ -36,7 +36,8 @@ def predict_knn(x_new, x_train, y_train, k=3):
 # new project sample to classify
 new_sample = np.array([7.8, 8.0, 7.0])
 
-prediction, nearest, distance = predict_knn(new_sample, x_train, y_train, k=3)
+prediction, nearest, distance = predict_knn(new_sample, x_train,
+y_train, k=3)
 
 print("new sample gene expression:", new_sample)
 print("nearest neighbours (sample index, distance):")
