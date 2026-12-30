@@ -21,7 +21,7 @@ expr.loc[["gene_5", "gene_11"], ["treat_1", "treat_2", "treat_3"]] -= 2.8
 fig, axes = plt.subplots(1, 2, figsize=(13, 5))
 
 # (A) gene expression heatmap
-im = axes[0].imshow(expr.values, camp="RdBu_r",aspect="auto")
+im = axes[0].imshow(expr.values, cmap="RdBu_r",aspect="auto")
 fig.colorbar(im, ax+axes[0], label="log2expression")
 axes[0].set_xticks(range(len(samples)), samples, rotation=45)
 axes[0].set_yticks(range(len(genes)), genes)
