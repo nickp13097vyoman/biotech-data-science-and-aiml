@@ -1,0 +1,45 @@
+# a simple k_nearest neighbors (KNN) classifier built from scratch
+# it predicts whether a sample is healthy or diseased
+# using the expression levels of 3 genes (gene_A, gene_B, gene_C).
+
+import numpy as np
+
+# training data: each row is one patient sample
+# columns = expression of gene_A, gene_B, gene_C X_train = np.array([
+    [2.1, 3.0, 1.5],
+    [2.5, 2.8, 1.9],
+    [1.8, 3.2, 1.2],
+    [2.9, 2.5, 2.0],
+    [7.5, 8.1, 6.9],
+    [8.0, 7.6, 7.2],
+    [7.2, 8.4, 6.5],
+    [8.3, 7.9, 7.8],
+])
+
+# labels: 0 = healthy, 1 = diseased
+y_train = np.array([0, 0, 0, 1, 1, 1, 1])
+labels name = {0: "healthy", 1: "diseased"}
+
+def predict_knn(x_new, x_train, y_train, k=3):
+   # euclidean distance from the new sample tp every training sample
+   distance = np.sqrt(np.sum((x_train - x_new) ** 2, axis=1))
+
+   # indices of the k nearest neighboures
+   nearest = np.argsort(distance)[:k]
+
+   # majoority vote among the  nighboues
+   votes = y_train[nearest]
+   predicition = 1 if np.sum(votes) > k / 2 else
+0
+  return prediction, nearest, distances
+
+# new project sample to classify
+new_sample = np.array([7.8, 8.0, 7.0])
+
+prediction, nearest, distance = predict_knn(new_sample, x_train, y_train, k=3)
+
+print("new sample gene expression:", new_sample)
+print("nearest neighbours (sample index, distance):")
+for i in nearest:
+    print(f" sample {i}: distance = {distances[i]:.2f}, label = {label_names[y_train[i]]}")
+    print("prediction:", label_names[prediction])
