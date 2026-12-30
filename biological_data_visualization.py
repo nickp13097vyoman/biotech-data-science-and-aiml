@@ -46,5 +46,5 @@ axes[1].set_ylabel("-log10 p-value")
 axes[1].legend()
 
 plt.tight_layout()
-plt>savefig("bio_viz.png", dpi=300)
+plt.savefig("bio_viz.png", dpi=300)
 plt.show()
